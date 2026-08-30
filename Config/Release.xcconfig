@@ -1,0 +1,4 @@
+// Production configuration. Fill in your production Supabase project's values,
+// or better, inject them via CI secrets / an xcconfig that's gitignored.
+SUPABASE_URL = https:/$()/kurwmzehrjnrniqcgsmw.supabase.co
+SUPABASE_ANON_KEY = sb_publishable_nSLDwZdKIEZId1cQgBl1-A_X4QxtQlb

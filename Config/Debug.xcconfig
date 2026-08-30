@@ -1,0 +1,7 @@
+// Local/dev configuration.
+// Get these two values from your Supabase project dashboard: Project Settings > API.
+// xcconfig can't hold values with certain special characters well, so if your anon key
+// contains "//" or other odd characters, prefer setting these via Info.plist directly
+// (see README "Configuration" section) instead.
+SUPABASE_URL = https:/$()/kurwmzehrjnrniqcgsmw.supabase.co
+SUPABASE_ANON_KEY = sb_publishable_nSLDwZdKIEZId1cQgBl1-A_X4QxtQlb
