@@ -97,12 +97,12 @@
 		3590F729DC6D670F362C03BF /* StablefordScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StablefordScorer.swift; sourceTree = "<group>"; };
 		363E8C3E202CCB1B33D964A0 /* StatsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsService.swift; sourceTree = "<group>"; };
 		3680351B7EF8AB967EB4F57B /* CreateRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateRoundView.swift; sourceTree = "<group>"; };
-		434276559725C306889426D5 /* LinksQAUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LinksQAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		434276559725C306889426D5 /* LinksQAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinksQAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		441CDE4CE83893F8EC67BF7D /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
 		4F6E81ACDEE79561BE2C98FB /* RangefinderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RangefinderView.swift; sourceTree = "<group>"; };
 		4FADD06D32C0D4C1AEED5C6D /* AddTripCourseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTripCourseView.swift; sourceTree = "<group>"; };
 		540DD0B96D0DFCEF1E95AD50 /* FriendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsView.swift; sourceTree = "<group>"; };
-		545D782E85DFE3FC6752A8B8 /* Links.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Links.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		545D782E85DFE3FC6752A8B8 /* Links.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Links.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		57F8DDCC8F9DAFD438001EEB /* CreateTripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateTripView.swift; sourceTree = "<group>"; };
 		5AABDE82358445F9BE1FE2D8 /* WolfOrderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WolfOrderView.swift; sourceTree = "<group>"; };
 		674B8B13B1209B97DC6EA18F /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
@@ -120,7 +120,7 @@
 		98381E3251E65C0E16980639 /* ProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileService.swift; sourceTree = "<group>"; };
 		9898CE1C463E88026497A735 /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
 		9CE5A9BFC664BE19123445E1 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		9D07082946944EEA90AF9B37 /* LinksTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LinksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D07082946944EEA90AF9B37 /* LinksTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9EFD2FDAF6107A5A6D6FE4EF /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
 		A291C32F740C2FBFC5B588FA /* StrokePlayScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokePlayScorer.swift; sourceTree = "<group>"; };
 		A41A63FAF883BC240F80ED66 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
@@ -640,6 +640,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				INFOPLIST_FILE = Links/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -656,6 +657,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -737,6 +739,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -757,6 +760,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				INFOPLIST_FILE = Links/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -773,6 +777,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -791,6 +796,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = WFUA6PU8B8;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
