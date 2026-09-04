@@ -48,11 +48,18 @@ struct CreateTripView: View {
     }
 
     private func create() async {
-        guard let profileId = appState.currentProfile?.id else { return }
         isSaving = true
         errorMessage = nil
         defer { isSaving = false }
         do {
+            // Read the user id live from the current session rather than the
+            // cached appState.currentProfile — this must exactly match what
+            // auth.uid() resolves to server-side, or the insert's row-level
+            // security check on `owner_id` fails. (See CreateRoundView.)
+            guard let profileId = await AuthService.shared.currentUserId else {
+                errorMessage = "Your session isn't ready yet — wait a moment and try again."
+                return
+            }
             let trip = try await TripService.shared.createTrip(
                 name: name,
                 ownerId: profileId,

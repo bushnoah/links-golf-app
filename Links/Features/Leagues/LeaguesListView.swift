@@ -125,7 +125,10 @@ private struct JoinLeagueView: View {
     }
 
     private func join() async {
-        guard let profileId = appState.currentProfile?.id else { return }
+        // Read live from the session, not the cached appState.currentProfile
+        // — must exactly match auth.uid() or the RLS check on `profile_id`
+        // fails when inserting the league_members row. (See CreateRoundView.)
+        guard let profileId = await AuthService.shared.currentUserId else { return }
         isJoining = true
         defer { isJoining = false }
         do {

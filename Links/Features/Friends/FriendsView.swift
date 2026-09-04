@@ -78,7 +78,10 @@ struct FriendsView: View {
     }
 
     private func sendRequest(to profileId: UUID) async {
-        guard let myId = appState.currentProfile?.id else { return }
+        // Read live from the session, not the cached appState.currentProfile
+        // — must exactly match auth.uid() or the RLS check on `requester_id`
+        // fails. (See CreateRoundView.)
+        guard let myId = await AuthService.shared.currentUserId else { return }
         try? await FriendService.shared.sendRequest(from: myId, to: profileId)
         searchResults.removeAll { $0.id == profileId }
     }
